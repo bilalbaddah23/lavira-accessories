@@ -1,0 +1,129 @@
+{
+  "brand": "Lavira Accessories",
+  "contactMode": "facebook",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "https://www.facebook.com/1023491427508401/",
+  "hours": "Confirm current shop hours with the team",
+  "hero": "/images/photo-d7874ea282e57421.jpg",
+  "story": "/images/photo-83f6d91d875ea3e8.jpg",
+  "galleryImages": [
+    "/images/photo-d7874ea282e57421.jpg",
+    "/images/photo-b295f1d5193f28b6.jpg",
+    "/images/photo-0403247337dacb67.jpg",
+    "/images/photo-83f6d91d875ea3e8.jpg",
+    "/images/photo-4b167e0262ba5660.jpg",
+    "/images/photo-325a3e13c39dd43d.jpg"
+  ],
+  "products": [
+    {
+      "id": "oval-link-necklace-earrings",
+      "name": "Oval-Link Necklace & Earrings",
+      "collection": "Sets",
+      "audience": "The edit",
+      "family": "",
+      "description": "Gold-tone oval-link necklace and matching long drop earrings shown on a white display bust. Published price shown; confirm current price and availability with the shop.",
+      "notes": [],
+      "price": 15,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-d7874ea282e57421.jpg"
+      ],
+      "source": "https://www.facebook.com/1023491427508401/posts/122141586363249718/"
+    },
+    {
+      "id": "monaco-link-bracelet",
+      "name": "Monaco Link Bracelet",
+      "collection": "Bracelets",
+      "audience": "The edit",
+      "family": "",
+      "description": "Bold gold-tone link bracelets with contrasting dark and patterned details; confirm your chosen variation. Published price shown; confirm current price and availability with the shop.",
+      "notes": [],
+      "price": 11,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-b295f1d5193f28b6.jpg"
+      ],
+      "source": "https://www.facebook.com/1023491427508401/posts/122141255595249718/"
+    },
+    {
+      "id": "pink-detail-bracelet",
+      "name": "Pink-Detail Bracelet",
+      "collection": "Bracelets",
+      "audience": "The edit",
+      "family": "",
+      "description": "A two-tone bracelet with small pink-looking details shown worn at the wrist. Published price shown; confirm current price and availability with the shop.",
+      "notes": [],
+      "price": 11,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-0403247337dacb67.jpg"
+      ],
+      "source": "https://www.facebook.com/1023491427508401/posts/122140963341249718/"
+    },
+    {
+      "id": "flower-necklace-earrings",
+      "name": "Flower Necklace & Earrings",
+      "collection": "Sets",
+      "audience": "The edit",
+      "family": "",
+      "description": "A delicate gold-tone necklace with small flower motifs and matching flower earrings shown on a display bust. Published price shown; confirm current price and availability with the shop.",
+      "notes": [],
+      "price": 20,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-83f6d91d875ea3e8.jpg"
+      ],
+      "source": "https://www.facebook.com/1023491427508401/posts/122140661889249718/"
+    },
+    {
+      "id": "pale-blue-detail-bracelet",
+      "name": "Pale-Blue Detail Bracelet",
+      "collection": "Bracelets",
+      "audience": "The edit",
+      "family": "",
+      "description": "A two-tone chain bracelet with pale blue-looking accents shown at the wrist. Published price shown; confirm current price and availability with the shop.",
+      "notes": [],
+      "price": 11,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-4b167e0262ba5660.jpg"
+      ],
+      "source": "https://www.facebook.com/1023491427508401/posts/122140500369249718/"
+    },
+    {
+      "id": "gold-tone-bracelet-edit",
+      "name": "Gold-Tone Bracelet Edit",
+      "collection": "Bracelets",
+      "audience": "The edit",
+      "family": "",
+      "description": "Three different gold-tone chain bracelet styles displayed in a presentation box; confirm the pictured style and whether the quoted price is per bracelet. Published price shown; confirm current price and availability with the shop.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the shop"
+      ],
+      "images": [
+        "/images/photo-325a3e13c39dd43d.jpg"
+      ],
+      "source": "https://www.facebook.com/1023491427508401/posts/122140387497249718/"
+    }
+  ],
+  "services": [],
+  "branches": [
+    {
+      "name": "Beirut, Lebanon",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Beirut+Lebanon"
+    }
+  ]
+}
